@@ -1,0 +1,16 @@
+function countPositivesSumNegatives(input) {
+  let positiveSum = 0;
+  let negativeSum = 0;
+  if (!input || input.length === 0) {
+    return [];
+  }
+
+  for (let i = 0; i < input.length; i++) {
+    if (input[i] > 0) {
+      positiveSum++;
+    } else if (input[i] < 0) {
+      negativeSum += input[i];
+    }
+  }
+  return [positiveSum, negativeSum];
+}
